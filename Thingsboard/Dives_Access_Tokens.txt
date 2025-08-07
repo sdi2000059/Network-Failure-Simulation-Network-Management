@@ -1,0 +1,21 @@
++------------------+
+| Indore Networke  |
++------------------+
+
+Thermometer01 : WqMfgTdYOLBlkQsUxU8r
+
+Thermometer02 : U81QtMbovlms5cYm7vOr
+
+Thermometer03 : zhdDYAMbWelMpOcT1I8g
+
+Thermometer04 : kSuDGiQ4ecgxuAk0f7a7
+
++------------------+
+| Outdoor Networke |
++------------------+
+
+Thermometer05 : Gx3lKg8NYNKlgXKvB26s
+
+Thermometer06 : C4wxq1fWafZA9I1wrAZP
+
+Thermometer07 : uRKIXZWFiShyiQyQQDZa

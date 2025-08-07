@@ -1,0 +1,247 @@
+{
+    "application": {
+        "apType": "ovs",
+        "authentication": "none",
+        "dpctl": "",
+        "enableWmediumd": "0",
+        "ipBase": "10.0.0.0/8",
+        "mode": "g",
+        "netflow": {
+            "nflowAddId": "0",
+            "nflowTarget": "",
+            "nflowTimeout": "600"
+        },
+        "openFlowVersions": {
+            "ovsOf10": "1",
+            "ovsOf11": "0",
+            "ovsOf12": "0",
+            "ovsOf13": "0"
+        },
+        "passwd": "",
+        "sflow": {
+            "sflowHeader": "128",
+            "sflowPolling": "30",
+            "sflowSampling": "400",
+            "sflowTarget": ""
+        },
+        "startCLI": "0",
+        "switchType": "ovs",
+        "terminalType": "xterm"
+    },
+    "aps": [
+        {
+            "number": "1",
+            "opts": {
+                "apType": "default",
+                "authentication": "none",
+                "channel": "1",
+                "controllers": [
+                    "c0"
+                ],
+                "hostname": "ap1",
+                "mode": "g",
+                "nodeNum": 1,
+                "passwd": "",
+                "range": "default",
+                "ssid": "ap1-ssid",
+                "wlans": 1
+            },
+            "x": "439.0",
+            "y": "363.0"
+        },
+        {
+            "number": "2",
+            "opts": {
+                "apType": "default",
+                "authentication": "none",
+                "channel": "1",
+                "controllers": [
+                    "c0"
+                ],
+                "hostname": "ap2",
+                "mode": "g",
+                "nodeNum": 2,
+                "passwd": "",
+                "range": "default",
+                "ssid": "ap2-ssid",
+                "wlans": 1
+            },
+            "x": "743.0",
+            "y": "587.0"
+        },
+        {
+            "number": "3",
+            "opts": {
+                "apType": "default",
+                "authentication": "none",
+                "channel": "1",
+                "controllers": [
+                    "c0"
+                ],
+                "hostname": "ap3",
+                "mode": "g",
+                "nodeNum": 3,
+                "passwd": "",
+                "range": "default",
+                "ssid": "ap3-ssid",
+                "wlans": 1
+            },
+            "x": "1306.0",
+            "y": "509.0"
+        },
+        {
+            "number": "4",
+            "opts": {
+                "apType": "default",
+                "authentication": "none",
+                "channel": "1",
+                "controllers": [
+                    "c0"
+                ],
+                "hostname": "ap4",
+                "mode": "g",
+                "nodeNum": 4,
+                "passwd": "",
+                "range": "default",
+                "ssid": "ap4-ssid",
+                "wlans": 1
+            },
+            "x": "1007.0",
+            "y": "161.0"
+        }
+    ],
+    "controllers": [
+        {
+            "opts": {
+                "controllerProtocol": "tcp",
+                "controllerType": "ref",
+                "hostname": "c0",
+                "remoteIP": "127.0.0.1",
+                "remotePort": 6653
+            },
+            "x": "687.0",
+            "y": "60.0"
+        }
+    ],
+    "hosts": [
+        {
+            "number": "1",
+            "opts": {
+                "hostname": "h1",
+                "nodeNum": 1,
+                "sched": "host"
+            },
+            "x": "82.0",
+            "y": "48.0"
+        }
+    ],
+    "links": [
+        {
+            "dest": "s1",
+            "opts": {},
+            "src": "h1"
+        }
+    ],
+    "stations": [
+        {
+            "number": "1",
+            "opts": {
+                "hostname": "sta1",
+                "mode": "g",
+                "nodeNum": 1,
+                "range": "100",
+                "sched": "station",
+                "wlans": 1,
+                "wpans": 0
+            },
+            "x": "272.0",
+            "y": "249.0"
+        },
+        {
+            "number": "2",
+            "opts": {
+                "hostname": "sta2",
+                "mode": "g",
+                "nodeNum": 2,
+                "range": "100",
+                "sched": "station",
+                "wlans": 1,
+                "wpans": 0
+            },
+            "x": "586.0",
+            "y": "380.0"
+        },
+        {
+            "number": "3",
+            "opts": {
+                "hostname": "sta3",
+                "mode": "g",
+                "nodeNum": 3,
+                "range": "100",
+                "sched": "station",
+                "wlans": 1,
+                "wpans": 0
+            },
+            "x": "905.0",
+            "y": "595.0"
+        },
+        {
+            "number": "4",
+            "opts": {
+                "hostname": "sta4",
+                "mode": "g",
+                "nodeNum": 4,
+                "range": "100",
+                "sched": "station",
+                "wlans": 1,
+                "wpans": 0
+            },
+            "x": "1171.0",
+            "y": "561.0"
+        },
+        {
+            "number": "5",
+            "opts": {
+                "hostname": "sta5",
+                "mode": "g",
+                "nodeNum": 5,
+                "range": "100",
+                "sched": "station",
+                "wlans": 1,
+                "wpans": 0
+            },
+            "x": "1106.0",
+            "y": "153.0"
+        },
+        {
+            "number": "6",
+            "opts": {
+                "hostname": "sta6",
+                "mode": "g",
+                "nodeNum": 6,
+                "range": "100",
+                "sched": "station",
+                "wlans": 1,
+                "wpans": 0
+            },
+            "x": "1330.0",
+            "y": "345.0"
+        }
+    ],
+    "switches": [
+        {
+            "number": "1",
+            "opts": {
+                "controllers": [
+                    "c0"
+                ],
+                "hostname": "s1",
+                "nodeNum": 1,
+                "switchType": "default"
+            },
+            "x": "385.0",
+            "y": "47.0"
+        }
+    ],
+    "version": "2"
+}
